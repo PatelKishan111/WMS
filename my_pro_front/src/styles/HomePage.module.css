@@ -1,0 +1,77 @@
+.homeContainer {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../assets/images/home_back.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  position: relative;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+  margin-bottom: 25px;
+}
+
+.moduleBox {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+  max-width: 450px;
+}
+
+.moduleText {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btnPhysio,
+.btnDental {
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 15px 30px;
+  min-width: 160px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Specific background colors */
+.btnPhysio {
+  background-color: #28a745;
+}
+
+.btnDental {
+  background-color: #007bff;
+}
+
+/* Hover effects */
+.btnPhysio:hover {
+  background-color: #218838;
+}
+
+.btnDental:hover {
+  background-color: #0056b3;
+}

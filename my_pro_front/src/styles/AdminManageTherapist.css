@@ -1,0 +1,146 @@
+/* Container setup */
+.admin-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar-aware content */
+.admin-content {
+  margin-left: 250px; /* space for sidebar */
+  padding: 40px;
+  width: calc(100% - 250px);
+  box-sizing: border-box;
+}
+
+/* Title styling */
+.admin-content h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Button styling */
+.btn {
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  text-align: center;
+  background-color: white;
+  border: 2px solid #00b339;
+  color: #00b339;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #00b339;
+  color: white;
+}
+
+.btn-edit {
+  border-color: #ffc107;
+  color: #ffc107;
+  background-color: white;
+}
+
+.btn-edit:hover {
+  background-color: #ffc107;
+  color: white;
+}
+
+.btn-delete {
+  border-color: #dc3545;
+  color: #dc3545;
+  background-color: white;
+}
+
+.btn-delete:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Table styles - clean look without grid lines */
+.therapist-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.therapist-table th,
+.therapist-table td {
+  padding: 14px 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd; /* soft underline only */
+}
+
+.therapist-table th {
+  background-color: #f9f9f9;
+  font-weight: bold;
+}
+
+.therapist-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Button layout inside table */
+.therapist-table td .btn {
+  margin: 5px;
+}
+
+/* Option 2 Styles: Modern table design */
+.therapist-table {
+  border: 1px solid #ccc; /* Adds a border to the table */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.therapist-table th,
+.therapist-table td {
+  padding: 12px 16px;
+  font-size: 16px;
+}
+
+.therapist-table th {
+  background-color: #e8f0fe; /* Light blue background for headers */
+  color: #003366; /* Dark blue text */
+}
+
+.therapist-table tr {
+  transition: background-color 0.3s ease;
+}
+
+.therapist-table tr:hover {
+  background-color: #e1f5fe; /* Light blue hover effect */
+}
+
+.therapist-table td {
+  background-color: #f9f9f9;
+  color: #555; /* Darker text for readability */
+}
+
+.therapist-table td .btn {
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.therapist-table td .btn:hover {
+  background-color: #ddd;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-content {
+    margin-left: 210px;
+    width: calc(100% - 210px);
+  }
+
+  .therapist-table th,
+  .therapist-table td {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,110 @@
+/* Top Header */
+.top-header {
+  height: 80px;
+  background-color: #085178;
+  padding: 0 30px;
+  color: white;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.project-title {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  height: calc(100vh - 80px); /* 100% viewport height minus header */
+  background-color: #10c249;
+  color: white;
+  padding: 20px;
+  position: fixed;
+  top: 80px; /* Push below the top header */
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Ensures Logout is pushed to the bottom */
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a,
+.logout-button {
+  color: blue;
+  text-decoration: none;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 5px;
+  background-color: white;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  text-align: center;
+  height: 60px;         /* Fixed height */
+  width: 100%;          /* Make all same width */
+  box-sizing: border-box;
+  line-height: 1.2;
+  word-wrap: break-word;
+  white-space: normal;  /* Allow wrapping */
+}
+
+.sidebar ul li a:hover {
+  background-color: #177ce1; /* Hover background color */
+  color: white; /* White text on hover */
+}
+
+/* Styling for the Logout button */
+.logout-container {
+  margin-top: auto; /* Pushes Logout to the bottom */
+}
+
+.logout-button {
+  color: blue; /* Change text color to white */
+  text-decoration: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center; /* Vertically center the text */
+  justify-content: center; /* Horizontally center the text */
+  padding: 10px;
+  border-radius: 5px;
+  background-color: white; /* White background */
+  transition: background-color 0.2s ease, color 0.2s ease;
+  height: 40px; /* Ensure the button has a fixed height for vertical centering */
+}
+
+.logout-button:hover {
+  background-color: #177ce1; /* Hover background color */
+  color: white; /* White text on hover */
+}

@@ -1,0 +1,111 @@
+/* Container layout */
+.admin-container {
+    display: flex;
+    height: 100vh;
+  }
+  
+  /* Content area */
+  .admin-content {
+    margin-left: 250px;
+    margin-top: 60px;
+    padding: 30px;
+    width: calc(100% - 250px);
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+  
+  /* Header title */
+  .admin-content h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #00b339;
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 2px solid #00b339;
+    padding-bottom: 10px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* Form style */
+  .add-patient-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Rows inside form */
+  .form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  /* Input group */
+  .form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .form-group input,
+  .form-group select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  /* Section titles inside form */
+  .add-patient-form h3 {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    color: #00b339;
+  }
+  
+  /* Buttons */
+  .btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 16px;
+    text-align: center;
+    background-color: white;
+    border: 2px solid #00b339;
+    color: #00b339;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #00b339;
+    color: white;
+  }
+  
+  .btn-primary {
+    border-color: #00b339;
+    color: #00b339;
+    background-color: white;
+  }
+  
+  .btn-primary:hover {
+    background-color: #00b339;
+    color: white;
+  }

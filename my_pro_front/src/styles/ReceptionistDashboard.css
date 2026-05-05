@@ -1,0 +1,133 @@
+/* === Page Container === */
+.admin-dashboard-page {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* === Dashboard Content Area === */
+.admin-dashboard-content {
+  margin-left: 250px;
+  padding: 40px;
+  width: calc(100% - 250px);
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.dashboard-heading {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #003366;
+}
+
+/* === Stat Cards Section === */
+.dashboard-stats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  flex: 1;
+  background-color: #e8f0fe;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 51, 102, 0.1);
+  text-align: center;
+}
+
+.stat-card h2 {
+  font-size: 20px;
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #00b339;
+}
+
+/* === Quick Actions === */
+.quick-actions-section {
+  margin-bottom: 40px;
+}
+
+.quick-actions-section h2 {
+  font-size: 22px;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.quick-actions {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.quick-actions li {
+  background-color: #f9f9f9;
+  padding: 16px 24px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.quick-actions li:hover {
+  background-color: #e1f5fe;
+}
+
+/* === Upcoming Appointments === */
+.upcoming-appointments-section h2 {
+  font-size: 22px;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.upcoming-list {
+  list-style: none;
+  padding: 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.upcoming-list li {
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  color: #555;
+}
+
+.upcoming-list li:last-child {
+  border-bottom: none;
+}
+
+.upcoming-list li:hover {
+  background-color: #e1f5fe;
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  .admin-dashboard-content {
+    margin-left: 210px;
+    width: calc(100% - 210px);
+    padding: 20px;
+  }
+
+  .dashboard-stats {
+    flex-direction: column;
+  }
+
+  .quick-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

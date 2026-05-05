@@ -1,0 +1,39 @@
+/* src/styles/ViewPatient.css */
+
+.view-patient-page {
+    display: flex;
+  }
+  
+  /* Container for patient details */
+  .view-container {
+    margin-left: 270px; /* Adjust for sidebar */
+    padding: 40px;
+    box-sizing: border-box;
+  }
+  
+  /* Page title */
+  .view-container h2 {
+    color: #002b5c;
+    margin-bottom: 30px;
+  }
+  
+  /* Patient detail layout */
+  .patient-details {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+    max-width: 600px;
+  }
+  
+  /* Each detail line */
+  .patient-details p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  /* Label in each line */
+  .patient-details strong {
+    color: #002b5c;
+  }

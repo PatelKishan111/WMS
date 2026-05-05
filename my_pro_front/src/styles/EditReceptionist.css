@@ -1,0 +1,73 @@
+/* Add this CSS for table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+  
+  th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #00b339;
+    color: white;
+  }
+  
+  /* Add some padding for the sidebar */
+  .admin-container {
+    display: flex;
+    height: 100vh;
+    padding: 10px;
+  }
+  
+  /* Content area */
+  .admin-content {
+    margin-left: 250px;
+    margin-top: 60px;
+    padding: 30px;
+    width: calc(100% - 250px);
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+  
+  /* Form container */
+  .form-container {
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+  }
+  
+  /* Input styling */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="date"],
+  select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+    margin-bottom: 15px;
+  }
+  
+  /* Button styling */
+  button {
+    padding: 12px 20px;
+    border-radius: 6px;
+    background-color: #00b339;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #009a2e;
+  }

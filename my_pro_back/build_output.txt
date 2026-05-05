@@ -1,0 +1,630 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/Users/kishanpatel/.m2/wrapper/dists/apache-maven-3.9.9/3477a4f1/lib/jansi-2.4.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/Users/kishanpatel/.m2/wrapper/dists/apache-maven-3.9.9/3477a4f1/lib/guava-33.2.1-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------------< com.find:wms >----------------------------
+[INFO] Building wms 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ wms ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ wms ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 58 source files with javac [debug parameters release 21] to target/classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/config/SecurityConfig.java:[31,43] variable jwtAuthFilter not initialized in the default constructor
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/config/SecurityConfig.java:[32,31] variable userService not initialized in the default constructor
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/model/User.java:[89,8] com.find.wms.model.User is not abstract and does not override abstract method getUsername() in org.springframework.security.core.userdetails.UserDetails
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/security/JwtUtil.java:[71,33] cannot find symbol
+  symbol:   method getTherapist()
+  location: variable user of type com.find.wms.model.User
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/security/JwtUtil.java:[72,36] cannot find symbol
+  symbol:   method getTherapist()
+  location: variable user of type com.find.wms.model.User
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[60,21] cannot find symbol
+  symbol:   method builder()
+  location: class com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[61,35] cannot find symbol
+  symbol:   method getName()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[62,36] cannot find symbol
+  symbol:   method getEmail()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[63,44] cannot find symbol
+  symbol:   method getContactNumber()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[64,39] cannot find symbol
+  symbol:   method getUsername()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[65,39] cannot find symbol
+  symbol:   method getPassword()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[66,37] cannot find symbol
+  symbol:   method getGender()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[67,40] cannot find symbol
+  symbol:   method getBirthDate()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[68,38] cannot find symbol
+  symbol:   method getAddress()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[69,35] cannot find symbol
+  symbol:   method getCity()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[70,36] cannot find symbol
+  symbol:   method getState()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[71,38] cannot find symbol
+  symbol:   method getCountry()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[72,38] cannot find symbol
+  symbol:   method getZipCode()
+  location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[77,29] cannot find symbol
+  symbol:   method builder()
+  location: class com.find.wms.dto.AdminResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[78,26] cannot find symbol
+  symbol:   method getId()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[79,28] cannot find symbol
+  symbol:   method getName()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[80,29] cannot find symbol
+  symbol:   method getEmail()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[81,37] cannot find symbol
+  symbol:   method getContactNumber()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[82,32] cannot find symbol
+  symbol:   method getUsername()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[83,30] cannot find symbol
+  symbol:   method getGender()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[84,33] cannot find symbol
+  symbol:   method getBirthDate()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[85,31] cannot find symbol
+  symbol:   method getAddress()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[86,28] cannot find symbol
+  symbol:   method getCity()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[87,29] cannot find symbol
+  symbol:   method getState()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[88,31] cannot find symbol
+  symbol:   method getCountry()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[89,31] cannot find symbol
+  symbol:   method getZipCode()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[43,51] cannot find symbol
+  symbol:   method getUsername()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[46,48] cannot find symbol
+  symbol:   method getEmail()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[51,55] cannot find symbol
+  symbol:   method getPassword()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[54,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.find.wms.model.User
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[55,32] cannot find symbol
+  symbol:   method getUsername()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[56,32] cannot find symbol
+  symbol:   method getPassword()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[57,32] cannot find symbol
+  symbol:   method getName()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[65,14] cannot find symbol
+  symbol:   method setUser(com.find.wms.model.User)
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[76,47] cannot find symbol
+  symbol:   method getName()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[77,48] cannot find symbol
+  symbol:   method getEmail()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[78,56] cannot find symbol
+  symbol:   method getContactNumber()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[79,49] cannot find symbol
+  symbol:   method getGender()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[80,52] cannot find symbol
+  symbol:   method getBirthDate()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[81,50] cannot find symbol
+  symbol:   method getAddress()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[82,47] cannot find symbol
+  symbol:   method getCity()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[83,48] cannot find symbol
+  symbol:   method getState()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[84,50] cannot find symbol
+  symbol:   method getCountry()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[85,50] cannot find symbol
+  symbol:   method getZipCode()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[88,38] cannot find symbol
+  symbol:   method getUser()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[89,50] cannot find symbol
+  symbol:   method getName()
+  location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[102,48] cannot find symbol
+  symbol:   method getUser()
+  location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[57,47] cannot find symbol
+  symbol:   method getDate()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[58,47] cannot find symbol
+  symbol:   method getTime()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[61,35] cannot find symbol
+  symbol:   method getDepartmentId()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[62,35] cannot find symbol
+  symbol:   method getPatientId()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[63,35] cannot find symbol
+  symbol:   method getTherapistId()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[78,47] cannot find symbol
+  symbol:   method getDate()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[79,47] cannot find symbol
+  symbol:   method getTime()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[83,35] cannot find symbol
+  symbol:   method getDepartmentId()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[84,35] cannot find symbol
+  symbol:   method getPatientId()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[85,35] cannot find symbol
+  symbol:   method getTherapistId()
+  location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[166,62] cannot find symbol
+  symbol:   method getPatient()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[166,97] cannot find symbol
+  symbol:   method getPatient()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[168,35] cannot find symbol
+  symbol:   method builder()
+  location: class com.find.wms.dto.AppointmentResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[169,32] cannot find symbol
+  symbol:   method getId()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[170,34] cannot find symbol
+  symbol:   method getDate()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[171,34] cannot find symbol
+  symbol:   method getTime()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[172,64] cannot find symbol
+  symbol:   method getDepartment()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[173,58] cannot find symbol
+  symbol:   method getPatient()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[174,62] cannot find symbol
+  symbol:   method getTherapist()
+  location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[179,34] cannot find symbol
+  symbol:   method builder()
+  location: class com.find.wms.dto.DepartmentResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[180,31] cannot find symbol
+  symbol:   method getId()
+  location: variable department of type com.find.wms.model.Department
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[181,33] cannot find symbol
+  symbol:   method getName()
+  location: variable department of type com.find.wms.model.Department
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[186,31] cannot find symbol
+  symbol:   method builder()
+  location: class com.find.wms.dto.PatientResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[187,28] cannot find symbol
+  symbol:   method getId()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[188,30] cannot find symbol
+  symbol:   method getName()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[189,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[190,39] cannot find symbol
+  symbol:   method getContactNumber()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[191,32] cannot find symbol
+  symbol:   method getGender()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[192,35] cannot find symbol
+  symbol:   method getBirthDate()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[193,33] cannot find symbol
+  symbol:   method getAddress()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[194,30] cannot find symbol
+  symbol:   method getCity()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[195,31] cannot find symbol
+  symbol:   method getState()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[196,33] cannot find symbol
+  symbol:   method getCountry()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[197,33] cannot find symbol
+  symbol:   method getZipCode()
+  location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[202,33] cannot find symbol
+  symbol:   method builder()
+  location: class com.find.wms.dto.TherapistResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[203,30] cannot find symbol
+  symbol:   method getId()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[204,32] cannot find symbol
+  symbol:   method getName()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[205,33] cannot find symbol
+  symbol:   method getEmail()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[206,41] cannot find symbol
+  symbol:   method getContactNumber()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[207,36] cannot find symbol
+  symbol:   method getUsername()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[208,34] cannot find symbol
+  symbol:   method getGender()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[209,37] cannot find symbol
+  symbol:   method getBirthDate()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[210,35] cannot find symbol
+  symbol:   method getAddress()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[211,32] cannot find symbol
+  symbol:   method getCity()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[212,33] cannot find symbol
+  symbol:   method getState()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[213,35] cannot find symbol
+  symbol:   method getCountry()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[214,35] cannot find symbol
+  symbol:   method getZipCode()
+  location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AppointmentService.java:[49,27] cannot find symbol
+  symbol:   method setDepartment(com.find.wms.model.Department)
+  location: variable appointmentDetails of type com.find.wms.model.Appointment
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.212 s
+[INFO] Finished at: 2026-04-14T18:00:39+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project wms: Compilation failure: Compilation failure: 
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/config/SecurityConfig.java:[31,43] variable jwtAuthFilter not initialized in the default constructor
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/config/SecurityConfig.java:[32,31] variable userService not initialized in the default constructor
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/model/User.java:[89,8] com.find.wms.model.User is not abstract and does not override abstract method getUsername() in org.springframework.security.core.userdetails.UserDetails
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/security/JwtUtil.java:[71,33] cannot find symbol
+[ERROR]   symbol:   method getTherapist()
+[ERROR]   location: variable user of type com.find.wms.model.User
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/security/JwtUtil.java:[72,36] cannot find symbol
+[ERROR]   symbol:   method getTherapist()
+[ERROR]   location: variable user of type com.find.wms.model.User
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[60,21] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[61,35] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[62,36] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[63,44] cannot find symbol
+[ERROR]   symbol:   method getContactNumber()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[64,39] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[65,39] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[66,37] cannot find symbol
+[ERROR]   symbol:   method getGender()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[67,40] cannot find symbol
+[ERROR]   symbol:   method getBirthDate()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[68,38] cannot find symbol
+[ERROR]   symbol:   method getAddress()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[69,35] cannot find symbol
+[ERROR]   symbol:   method getCity()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[70,36] cannot find symbol
+[ERROR]   symbol:   method getState()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[71,38] cannot find symbol
+[ERROR]   symbol:   method getCountry()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[72,38] cannot find symbol
+[ERROR]   symbol:   method getZipCode()
+[ERROR]   location: variable adminRequest of type com.find.wms.dto.AdminRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[77,29] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.find.wms.dto.AdminResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[78,26] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[79,28] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[80,29] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[81,37] cannot find symbol
+[ERROR]   symbol:   method getContactNumber()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[82,32] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[83,30] cannot find symbol
+[ERROR]   symbol:   method getGender()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[84,33] cannot find symbol
+[ERROR]   symbol:   method getBirthDate()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[85,31] cannot find symbol
+[ERROR]   symbol:   method getAddress()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[86,28] cannot find symbol
+[ERROR]   symbol:   method getCity()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[87,29] cannot find symbol
+[ERROR]   symbol:   method getState()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[88,31] cannot find symbol
+[ERROR]   symbol:   method getCountry()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AdminController.java:[89,31] cannot find symbol
+[ERROR]   symbol:   method getZipCode()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[43,51] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[46,48] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[51,55] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[54,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.find.wms.model.User
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[55,32] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[56,32] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[57,32] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[65,14] cannot find symbol
+[ERROR]   symbol:   method setUser(com.find.wms.model.User)
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[76,47] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[77,48] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[78,56] cannot find symbol
+[ERROR]   symbol:   method getContactNumber()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[79,49] cannot find symbol
+[ERROR]   symbol:   method getGender()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[80,52] cannot find symbol
+[ERROR]   symbol:   method getBirthDate()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[81,50] cannot find symbol
+[ERROR]   symbol:   method getAddress()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[82,47] cannot find symbol
+[ERROR]   symbol:   method getCity()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[83,48] cannot find symbol
+[ERROR]   symbol:   method getState()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[84,50] cannot find symbol
+[ERROR]   symbol:   method getCountry()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[85,50] cannot find symbol
+[ERROR]   symbol:   method getZipCode()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[88,38] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[89,50] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable adminDetails of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AdminService.java:[102,48] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable admin of type com.find.wms.model.Admin
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[57,47] cannot find symbol
+[ERROR]   symbol:   method getDate()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[58,47] cannot find symbol
+[ERROR]   symbol:   method getTime()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[61,35] cannot find symbol
+[ERROR]   symbol:   method getDepartmentId()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[62,35] cannot find symbol
+[ERROR]   symbol:   method getPatientId()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[63,35] cannot find symbol
+[ERROR]   symbol:   method getTherapistId()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[78,47] cannot find symbol
+[ERROR]   symbol:   method getDate()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[79,47] cannot find symbol
+[ERROR]   symbol:   method getTime()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[83,35] cannot find symbol
+[ERROR]   symbol:   method getDepartmentId()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[84,35] cannot find symbol
+[ERROR]   symbol:   method getPatientId()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[85,35] cannot find symbol
+[ERROR]   symbol:   method getTherapistId()
+[ERROR]   location: variable appointmentRequest of type com.find.wms.dto.AppointmentRequest
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[166,62] cannot find symbol
+[ERROR]   symbol:   method getPatient()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[166,97] cannot find symbol
+[ERROR]   symbol:   method getPatient()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[168,35] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.find.wms.dto.AppointmentResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[169,32] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[170,34] cannot find symbol
+[ERROR]   symbol:   method getDate()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[171,34] cannot find symbol
+[ERROR]   symbol:   method getTime()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[172,64] cannot find symbol
+[ERROR]   symbol:   method getDepartment()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[173,58] cannot find symbol
+[ERROR]   symbol:   method getPatient()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[174,62] cannot find symbol
+[ERROR]   symbol:   method getTherapist()
+[ERROR]   location: variable appointment of type com.find.wms.model.Appointment
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[179,34] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.find.wms.dto.DepartmentResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[180,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable department of type com.find.wms.model.Department
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[181,33] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable department of type com.find.wms.model.Department
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[186,31] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.find.wms.dto.PatientResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[187,28] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[188,30] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[189,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[190,39] cannot find symbol
+[ERROR]   symbol:   method getContactNumber()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[191,32] cannot find symbol
+[ERROR]   symbol:   method getGender()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[192,35] cannot find symbol
+[ERROR]   symbol:   method getBirthDate()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[193,33] cannot find symbol
+[ERROR]   symbol:   method getAddress()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[194,30] cannot find symbol
+[ERROR]   symbol:   method getCity()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[195,31] cannot find symbol
+[ERROR]   symbol:   method getState()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[196,33] cannot find symbol
+[ERROR]   symbol:   method getCountry()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[197,33] cannot find symbol
+[ERROR]   symbol:   method getZipCode()
+[ERROR]   location: variable patient of type com.find.wms.model.Patient
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[202,33] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.find.wms.dto.TherapistResponse
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[203,30] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[204,32] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[205,33] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[206,41] cannot find symbol
+[ERROR]   symbol:   method getContactNumber()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[207,36] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[208,34] cannot find symbol
+[ERROR]   symbol:   method getGender()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[209,37] cannot find symbol
+[ERROR]   symbol:   method getBirthDate()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[210,35] cannot find symbol
+[ERROR]   symbol:   method getAddress()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[211,32] cannot find symbol
+[ERROR]   symbol:   method getCity()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[212,33] cannot find symbol
+[ERROR]   symbol:   method getState()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[213,35] cannot find symbol
+[ERROR]   symbol:   method getCountry()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/controller/AppointmentController.java:[214,35] cannot find symbol
+[ERROR]   symbol:   method getZipCode()
+[ERROR]   location: variable therapist of type com.find.wms.model.Therapist
+[ERROR] /Users/kishanpatel/Documents/Code/perfect/main_pro/my_pro_back/src/main/java/com/find/wms/service/AppointmentService.java:[49,27] cannot find symbol
+[ERROR]   symbol:   method setDepartment(com.find.wms.model.Department)
+[ERROR]   location: variable appointmentDetails of type com.find.wms.model.Appointment
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

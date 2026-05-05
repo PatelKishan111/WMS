@@ -1,0 +1,66 @@
+.adminDashboardPage {
+  display: flex;
+}
+
+.adminDashboardContent {
+  margin-left: 250px; /* Width of sidebar */
+  padding: 110px 30px 30px;
+  background-color: #e6f7f9; /* light bluish background matching logo */
+  min-height: 100vh;
+  width: 100%;
+}
+
+.dashboardHeading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #047857; /* dark green from logo */
+  margin-bottom: 30px;
+}
+
+.dashboardStats {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.statCard {
+  flex: 1;
+  min-width: 250px;
+  padding: 25px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.statCard h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #0f172a; /* dark blue for headings */
+}
+
+.statCard p {
+  font-size: 30px;
+  font-weight: bold;
+  color: #0c4a6e; /* strong blue color */
+}
+
+/* Individual Card Border Colors */
+.receptionist {
+  border-left: 6px solid #1d4ed8; /* medium blue */
+}
+
+.therapist {
+  border-left: 6px solid #059669; /* medium green */
+}
+
+.patient {
+  border-left: 6px solid #22c55e; /* light green */
+}

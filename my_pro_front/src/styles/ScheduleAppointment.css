@@ -1,0 +1,138 @@
+/* Main container for the schedule appointment page */
+.schedule-appointment-page {
+  display: flex;
+}
+
+/* Content container beside the sidebar */
+.form-container {
+  margin-left: 270px;
+  padding: 40px;
+  margin-top: 50px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Page heading style */
+h2 {
+  color: #002b5c;
+  margin-bottom: 20px;
+}
+
+/* Label styling */
+label {
+  margin-bottom: 10px;
+  font-weight: bold;
+  display: block;
+  color: #333;
+}
+
+/* Select dropdown styling */
+select {
+  padding: 10px;
+  margin-bottom: 20px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  background-color: #fff;
+  color: #333;
+  font-size: 1rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2210%22%20height%3D%225%22%20viewBox%3D%220%200%2010%205%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M0%200l5%205%205-5z%22%20fill%3D%22%23333%22/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 10px 5px;
+}
+
+/* Calendar container */
+.rbc-calendar {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Customize time gutter (left time column) */
+.rbc-time-gutter {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Customize event appearance */
+.rbc-event {
+  background-color: #177ce1;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 4px;
+  font-size: 0.85rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-container {
+    margin-left: 210px;
+    padding: 20px;
+  }
+
+  select {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+}
+
+/* ===== Modal Styles ===== */
+
+/* Modal background */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Modal content */
+.modal-content {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Modal heading */
+.modal-content h3 {
+  margin-bottom: 20px;
+  color: #002b5c;
+}
+
+/* Modal text content */
+.modal-content p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Modal buttons */
+.modal-content button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #5c6bc0;
+  color: white;
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+/* Hover effect */
+.modal-content button:hover {
+  background-color: #3f51b5;
+}
